@@ -1,1 +1,1 @@
-Entrega de atividades referentes a Lista de Exercícios una-sdm-lista-07
+EntregA de atividades referentes a Lista de Exercícios una-sdm-lista-07
